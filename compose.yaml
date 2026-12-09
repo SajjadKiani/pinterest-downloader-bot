@@ -1,0 +1,13 @@
+services:
+  bot:
+    build: .
+    image: pinterest-downloader-bot
+    container_name: pinterest-downloader-bot
+    env_file: .env
+    restart: unless-stopped
+    mem_limit: 300m
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

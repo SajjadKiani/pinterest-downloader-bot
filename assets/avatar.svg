@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF4B5C"/>
+      <stop offset="1" stop-color="#B8001F"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFE3E6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="320" cy="300" r="250" fill="#FFFFFF" opacity="0.06"/>
+  <!-- soft shadow -->
+  <ellipse cx="320" cy="512" rx="86" ry="16" fill="#5A0010" opacity="0.35"/>
+  <!-- map-pin body -->
+  <path d="M320 104 C222 104 152 176 152 268 C152 374 262 444 320 506 C378 444 488 374 488 268 C488 176 418 104 320 104 Z"
+        fill="url(#pin)"/>
+  <!-- download arrow -->
+  <g fill="#D50F2C">
+    <rect x="298" y="184" width="44" height="98" rx="14"/>
+    <path d="M242 262 L398 262 L320 342 Z" stroke="#D50F2C" stroke-width="18" stroke-linejoin="round"/>
+    <rect x="246" y="364" width="148" height="28" rx="14"/>
+  </g>
+</svg>
